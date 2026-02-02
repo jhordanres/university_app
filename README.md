@@ -2,7 +2,7 @@
 
 Esta aplicación fue desarrollada como prueba técnica para el rol de FrontEnd Engineer. Implementa una **Clean Architecture** robusta y utiliza las últimas tecnologías del ecosistema Flutter para demostrar ingeniería de software de alto nivel.
 
-## 🚀 Tecnologías Implementadas
+## Tecnologías Implementadas
 
 ### Core Architecture
 *   **Clean Architecture**: Separación estricta de responsabilidades (Domain, Data, Presentation, Application).
@@ -77,9 +77,3 @@ lib/
 ```
 
 ---
-
-## Notas del Desarrollador 
-
-*   **Manejo de Errores**: Se implementó manejo de excepciones en la capa de datos (`UniversitiesRemoteDatasource`) y se propagan limpiamente a la UI.
-*   **Optimización**: Uso de `const` constructors donde es posible para mejorar el rendimiento de reconstrucción de widgets.
-*   **Escalabilidad**: El uso de **GoRouter** y **Clean Architecture** permite que la app crezca con nuevas funcionalidades sin convertirse en código espagueti.
